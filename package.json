@@ -1,0 +1,15 @@
+{
+  "name": "@emmadavieswilcox/oneup-tech-test",
+  "author": "Emma Davies-Wilcox (emma.davies-wilcox@outlook.com)",
+  "description": "My solution to OneUp’s technical test.",
+  "version": "0.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Testing not yet configured\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/emmadavieswilcox/oneup-tech-test.git"
+  },
+  "homepage": "https://github.com/emmadavieswilcox/oneup-tech-test#readme"
+}
