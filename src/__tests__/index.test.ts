@@ -99,10 +99,10 @@ describe("isValidTree", () => {
             color: "gold",
             left: {
                 ornament: "bauble",
-                color: "blue",
+                color: "red",
                 left: {
                     ornament: "tinsel",
-                    color: "red"
+                    color: "blue"
                 }
             }
         };
