@@ -5,8 +5,10 @@ export interface BinaryTree {
     right?: BinaryTree;
 }
 
-export function isValidTree(tree: BinaryTree) {
-    if (!tree || Object.keys(tree).length === 0) return false;
-    if (!tree.color) return false;
-    if (!tree.ornament) return false;
+export const isValidTree = (tree: BinaryTree) => isValidNode(tree, true);
+
+function isValidNode(node: BinaryTree, isRoot: boolean) {
+    if (!node || Object.keys(node).length === 0) return false;
+    if (!node.color) return false;
+    if (!node.ornament) return false;
 }
