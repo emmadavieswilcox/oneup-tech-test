@@ -49,6 +49,10 @@ The following is the task brief [taken from Codewars](https://www.codewars.com/k
 > }) // => returns `false`
 > ```
 
+## My solution
+
+I opted for a simple **Node.js** project, written in **TypeScript** and tested using **Jest**, as it meant I could get up-and-running quickly with minimal boilerplate. I used **GitHub Copilot** within VS Code to bootstrap the project swiftly, and manually tidied-up the result. From there, I took a **TDD approach** to the problem, given the problem lent itself well to being developed with a test-driven mentality — the function being implemented is a pure function (deterministic with no side-effects), and the requirements are well-defined, so first writing all test cases and then writing the implementation to gradually make all tests pass made sense. I also chose a **recursive** solution to the problem rather than iterative, given trees are recursive data structures, so traversing the structure to test it meant a recursive algorithm made the most sense, both in terms of efficiency and elegance of the solution.
+
 ## Author
 
 Emma Davies-Wilcox ([@emmadavieswilcox](https://www.github.com/emmadavieswilcox))
