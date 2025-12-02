@@ -12,4 +12,6 @@ function isValidNode(node: BinaryTree, isRoot: boolean) {
     if (!node.color) return false;
     if (!node.ornament) return false;
     if (isRoot && node.ornament !== "star") return false;
+
+    return true;
 }
