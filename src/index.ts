@@ -6,5 +6,5 @@ export interface BinaryTree {
 }
 
 export function isValidTree(tree: BinaryTree) {
-    throw new Error("Function not yet implemented.");
+    if (!tree || Object.keys(tree).length === 0) return false;
 }
